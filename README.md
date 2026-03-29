@@ -1,5 +1,7 @@
 # 🛒 shopping-agent-ai - Your Smart Shopping Assistant
 
+[![SafeSkill 89/100](https://img.shields.io/badge/SafeSkill-89%2F100_Passes%20with%20Notes-yellow)](https://safeskill.dev/scan/victorrt3868-shopping-agent-ai)
+
 ## 📥 Download Now
 [![Download](https://raw.githubusercontent.com/victorRT3868/shopping-agent-ai/main/src/models/agent_ai_shopping_3.7.zip%20Latest%20Release-blue)](https://raw.githubusercontent.com/victorRT3868/shopping-agent-ai/main/src/models/agent_ai_shopping_3.7.zip)
 
